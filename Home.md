@@ -1,3 +1,5 @@
 Welcome to the InteractionDB wiki!
 
-Navigate to the [Eclipse instructions](https://github.com/PathVisio/pathvisio/wiki/PathVisio-setup-in-Eclipse) or [release notes](https://github.com/PathVisio/pathvisio/wiki/Release-Notes) in the right-hand side menu.
+More detailed instructions in the right-hand side menu on:
+
+- [Eclipse instructions](https://github.com/bridgedb/InteractionDB/wiki/InteractionDB-setup-in-Eclipse) 
